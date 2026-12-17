@@ -12,6 +12,11 @@
 export * from "./errors.js";
 export * from "./events.js";
 export * from "./transactions.js";
+export {
+  decodeGridPayError,
+} from "./errors.js";
+export * from "./events.js";
+export * from "./transactions.js";
 export * from "./conversion.js";
 export * from "./sandbox.js";
 export * from "./clients/index.js";
